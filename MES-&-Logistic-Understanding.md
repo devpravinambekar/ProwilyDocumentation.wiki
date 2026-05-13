@@ -23,6 +23,8 @@ MES sits between ERP and shop floor systems.
 - Machines perform the actual production  
 - MES continuously collects and processes real-time data  
 
+<img width="1049" height="566" alt="mermaid-diagram (1)" src="https://github.com/user-attachments/assets/e8c9435c-23ee-43d2-bdb1-76171ff6fd8e" />
+
 ---
 
 ## 3. Core Functional Areas
